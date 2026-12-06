@@ -1773,10 +1773,10 @@
         {
           "provider": "giky",
           "unit": "second",
-          "cents": 6.78
+          "cents": 7.1429
         }
       ],
-      "note": "720p, 16:9 from text or an image. Tokenify bills $2.10/M output tokens or $1.26/M with video input. Its per-second figure is an estimate from a live job. Giky publishes 6.78¢ per generated second at 720p and 5.42¢ at 480p."
+      "note": "720p, 16:9 from text or an image. Tokenify bills $2.10/M output tokens or $1.26/M with video input. Its per-second figure is an estimate from a live job. Giky publishes 7.1429¢ per generated second at 720p and 5.7143¢ at 480p."
     },
     {
       "id": "bytedance/seedance-2-0-fast",
