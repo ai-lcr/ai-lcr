@@ -107,31 +107,6 @@ export const REACHABILITY_MODEL = "(reachability)";
 
 export const PROVIDERS: Provider[] = [
   {
-    id: "kunavo",
-    label: "Kunavo",
-    base: "https://api.kunavo.com",
-    apiKeyEnv: "KUNAVO_API_KEY",
-    check: "inference",
-    // Kunavo carries Anthropic + Google only. Opus omitted to save cost —
-    // Sonnet + Haiku are enough to represent the Claude path here.
-    models: [
-      { id: "gemini-2-5-flash" },
-      { id: "gemini-2-5-pro" },
-      { id: "claude-haiku-4-5" },
-      { id: "claude-sonnet-4-6" },
-    ],
-    link: "https://kunavo.com/?ref=victorimf",
-    integrity: {
-      refBase: "https://openrouter.ai/api",
-      refApiKeyEnv: "OPENROUTER_API_KEY",
-      // One Gemini + one Claude representative; caching tested once (the Claude one).
-      models: [
-        { id: "gemini-2-5-flash", ref: "google/gemini-2.5-flash" },
-        { id: "claude-haiku-4-5", ref: "anthropic/claude-haiku-4.5", anthropicNative: true },
-      ],
-    },
-  },
-  {
     // DeepSeek's own official API — OpenAI-compatible. Use the current Flash
     // model id; the retired deepseek-v4-flash alias now routes to V4.1 Flash.
     // No integrity suite needed for the vendor's own endpoint.
